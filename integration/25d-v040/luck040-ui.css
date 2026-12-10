@@ -1,0 +1,11 @@
+/* Integration candidate — apply class through Luck040UI.decorate, never globally recolor cards. */
+.luck040-card{position:relative;border:2px solid var(--luck040-role,#8a98a5)!important;box-sizing:border-box}
+.luck040-card[data-selected="true"]{outline:2px solid #f4edd5;outline-offset:2px}
+.luck040-card[data-luck-legend="1"]{box-shadow:inset 0 0 0 2px #e5c26a}
+.luck040-role{display:inline-flex;align-items:center;gap:.2em;font-size:.7rem;line-height:1.2;color:var(--luck040-role);font-weight:700;max-width:100%;overflow-wrap:anywhere}
+.luck040-card .luck040-art{opacity:.8}
+.luck040-deck-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(100px,1fr));gap:8px;min-width:0}
+.luck040-filter{display:flex;flex-wrap:wrap;gap:6px}
+.luck040-damage{display:flex;height:12px;overflow:hidden;border-radius:6px}
+.luck040-fx{pointer-events:none;position:absolute;inset:0;display:grid;place-items:center;z-index:10}
+@media(prefers-reduced-motion:reduce){.luck040-fx{animation:none!important;transition:none!important}}
