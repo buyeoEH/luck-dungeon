@@ -1,0 +1,21 @@
+name: LUCK 2.5D staging check
+on:
+  push:
+    branches: ['integration/25d-v0.4.0-ui-staging']
+    paths:
+      - 'integration/25d-v040/**'
+      - '.github/workflows/luck-25d-staging-check.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  module-tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: node --version
+      - run: node --test integration/25d-v040/test-core.js
+      - run: echo 'Staging module checks only. Game integration and deployment are not authorized by this workflow.'
