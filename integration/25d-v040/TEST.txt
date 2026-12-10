@@ -1,0 +1,11 @@
+PASS role colors and remove vs direct-break reward
+PASS group, filter and stable ordering without mutation
+PASS promotion tier independent of rarity
+PASS damage exact sum, dedup, two battles in same round kept, missing luck null
+PASS invalid damage never silently added
+PASS missing telemetry is null, not fabricated zero
+PASS official/endless isolation and no raw logs in player summary
+PASS motion settings change presentation only; reduced motion honored
+PASS settings persist, fallback on storage failure
+PASS round contribution includes passive cards and labels estimated allocations
+10/10 module tests passed. No deployed game/browser test performed.
