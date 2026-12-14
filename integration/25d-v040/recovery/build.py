@@ -16,5 +16,6 @@ s=re.sub(r'window\.LUCK_CLOUD_CONFIG\s*=\s*\{[^}]*\};','window.LUCK_CLOUD_CONFIG
 # Record timing for all events at the existing emission point; preserve event schema.
 once('phase:context.phase||phase,...p','phase:context.phase||phase,client_time:new Date().toISOString(),elapsed_ms:currentPlayMs(),...p')
 s=s.replace('score:scoreValue()});roundUses=[];','score:scoreValue(),run_luck:typeof trialState313!=="undefined"?trialState313.runLuck:null,link_gauge:typeof p1Round!=="undefined"?p1Round.gaugeBonus:null});roundUses=[];')
-css=(root/'luck040-ui.css').read_text()+'\n'+(root/'restore.css').read_text();js=(root/'luck040-ui-core.js').read_text()+'\n'+(root/'restore.js').read_text()
+module_root=root if (root/'luck040-ui.css').exists() else root.parent
+css=(module_root/'luck040-ui.css').read_text()+'\n'+(root/'restore.css').read_text();js=(module_root/'luck040-ui-core.js').read_text()+'\n'+(root/'restore.js').read_text()
 once('</head>','<style>'+css+'</style></head>');once('</body>','<script>'+js+'</script></body>');out.write_text(s);print(out,out.stat().st_size)
