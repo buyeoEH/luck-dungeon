@@ -1,0 +1,12 @@
+loaded LUCK Dungeon 2.5D 복원판 · 0.4.0-recovery.1 errors []
+api object
+pierce [[100, 0, 0], [100, 70, 0], [100, 70, 50]]
+started {'round': 1, 'phase': 'hand', 'hand': 5, 'deck': 10, 'ap': 2} errors []
+deck 4
+filtered 3
+shop {'phase': 'shop', 'central': 1, 'sides': 2} errors []
+shop navigation {'before': '손재주', 'after': '삼연격', 'left': '손재주'}
+battle prep battle
+battle result {'phase': 'battle', 'round': 2, 'events': ['attack_stages317', 'pierce_breakdown', 'battle_resolved', 'combo_contribution', 'damage_contribution', 'damage_contribution', 'damage_contribution', 'round_result'], 'summary': {'values': {'aoe': 0, 'base': 9, 'card': 0, 'link': 0, 'boss': 0, 'followup': 0}, 'total': 9, 'coverage': 'complete', 'recordedBattles': 1, 'battles': 1, 'invalid': 0}} errors []
+result ui 1 charts 7 errors []
+snapshot {'events': 33, 'build': '0.4.0-recovery.1'}
